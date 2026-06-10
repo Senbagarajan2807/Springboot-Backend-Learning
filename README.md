@@ -9,6 +9,8 @@ Spring Web (REST API)
 Maven
 Postman (API Testing)
 📂 Project Structure
+<img width="1916" height="886" alt="image" src="https://github.com/user-attachments/assets/b9b6c0d7-bcc5-4fdd-99e3-43c7d7a475f0" />
+
 src/main/java/com/springboot/first_springboot_app
 │
 ├── BookController.java   # REST endpoints
@@ -38,6 +40,7 @@ Response:
 
 Data received: Lord Shiva102
 ➤ Update Book
+<img width="1915" height="967" alt="Screenshot 2026-06-10 094528" src="https://github.com/user-attachments/assets/340d0e7c-cd25-4ea1-8656-95fa9a86e45f" />
 
 PUT /bookApi/updateBook/{id}
 
@@ -53,6 +56,7 @@ Response:
   "bookName": "Lord Ayyappa"
 }
 ➤ Delete Book
+<img width="1919" height="966" alt="Screenshot 2026-06-10 094505" src="https://github.com/user-attachments/assets/5789c7ed-b96b-4b61-8ae0-9d84d70105fe" />
 
 DELETE /bookApi/deleteBook/{id}
 
