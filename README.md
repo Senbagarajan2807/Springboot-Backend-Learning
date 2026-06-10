@@ -11,6 +11,12 @@ Postman (API Testing)
 📂 Project Structure
 <img width="1916" height="886" alt="image" src="https://github.com/user-attachments/assets/b9b6c0d7-bcc5-4fdd-99e3-43c7d7a475f0" />
 
+
+
+
+
+
+
 src/main/java/com/springboot/first_springboot_app
 │
 ├── BookController.java   # REST endpoints
@@ -28,6 +34,13 @@ JSON request/response handling
 🔗 API Endpoints
 ➤ Create Book
 <img width="1919" height="959" alt="Screenshot 2026-06-10 094549" src="https://github.com/user-attachments/assets/118956d5-f97f-4182-973c-55d3c5226f86" />
+
+
+
+
+
+
+
 
 POST /bookApi/createBook
 
@@ -57,6 +70,15 @@ Response:
 }
 ➤ Delete Book
 <img width="1919" height="966" alt="Screenshot 2026-06-10 094505" src="https://github.com/user-attachments/assets/5789c7ed-b96b-4b61-8ae0-9d84d70105fe" />
+
+
+
+
+
+
+
+
+
 
 DELETE /bookApi/deleteBook/{id}
 
